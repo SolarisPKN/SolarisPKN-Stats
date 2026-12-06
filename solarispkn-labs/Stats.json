@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:00:15.473Z",
+  "updatedAt": "2026-12-06T06:00:31.535Z",
   "github": {
     "stars": 0,
     "forks": 0,
@@ -94,16 +94,16 @@
     "zoneId": "05d145b9d2d4d7c7f635671ca3c8a44f"
   },
   "pagespeed": {
-    "performance": 97,
+    "performance": 94,
     "accessibility": 100,
-    "bestPractices": 92,
+    "bestPractices": 100,
     "seo": 92,
-    "firstContentfulPaint": 438,
-    "largestContentfulPaint": 841,
-    "totalBlockingTime": 132,
+    "firstContentfulPaint": 442,
+    "largestContentfulPaint": 1338,
+    "totalBlockingTime": 144,
     "cumulativeLayoutShift": 0,
-    "speedIndex": 613,
-    "timeToInteractive": 1194,
+    "speedIndex": 1005,
+    "timeToInteractive": 1338,
     "url": "https://labs.solarispkn.com.ar",
     "strategy": "desktop"
   }
