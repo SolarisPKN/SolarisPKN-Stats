@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:00:15.762Z",
+  "updatedAt": "2026-12-14T17:00:16.155Z",
   "github": {
     "stars": 0,
     "forks": 0,
@@ -7,12 +7,12 @@
     "watchers": 0,
     "issuesClosed": 1,
     "pullRequestsOpen": 2,
-    "pullRequestsMerged": 21,
+    "pullRequestsMerged": 22,
     "releases": 2,
     "description": "Open-source technology lab and development hub for SolarisPKN projects, documentation, automation, embedded systems, and infrastructure experiments.",
     "homepageUrl": "https://labs.solarispkn.com.ar",
     "license": null,
-    "sizeKB": 182301,
+    "sizeKB": 182535,
     "isArchived": false,
     "isFork": false,
     "primaryLanguage": "Astro",
@@ -20,7 +20,12 @@
       {
         "name": "Astro",
         "color": "#ff5a03",
-        "bytes": 222939
+        "bytes": 224368
+      },
+      {
+        "name": "JavaScript",
+        "color": "#f1e05a",
+        "bytes": 163152
       },
       {
         "name": "MDX",
@@ -28,19 +33,14 @@
         "bytes": 159320
       },
       {
-        "name": "JavaScript",
-        "color": "#f1e05a",
-        "bytes": 152519
-      },
-      {
         "name": "CSS",
         "color": "#663399",
-        "bytes": 55153
+        "bytes": 55752
       },
       {
         "name": "Python",
         "color": "#3572A5",
-        "bytes": 15398
+        "bytes": 15504
       },
       {
         "name": "HTML",
@@ -71,20 +71,20 @@
       "infrasctructure"
     ],
     "defaultBranch": "main",
-    "totalCommits": 160,
+    "totalCommits": 162,
     "lastCommit": {
-      "sha": "db4ac15eeb3e94cfb9e2930982cdc72da24c4f13",
-      "message": "fix(security): actualizar undici vulnerable y asegurar el lockfile (#27)\n\n* fix(security): override vulnerable transitive undici to 7.30.1\n\n* fix(security): lock patched undici integrity and version",
-      "date": "2026-11-08T10:33:18Z"
+      "sha": "30eb742cbf1f34ae9cbce37a50fb23964ee4ccb6",
+      "message": "fix(portfolio): improve technology logo contrast in dark theme",
+      "date": "2026-12-14T12:36:08Z"
     },
     "createdAt": "2026-06-13T20:34:39Z",
     "updatedAt": "2026-11-08T10:33:23Z",
-    "pushedAt": "2026-11-14T02:15:40Z",
+    "pushedAt": "2026-12-14T12:36:10Z",
     "_rateLimit": {
       "limit": 5000,
       "cost": 1,
       "remaining": 4999,
-      "resetAt": "2026-12-14T12:00:14Z"
+      "resetAt": "2026-12-14T18:00:15Z"
     }
   },
   "cloudflare": {
