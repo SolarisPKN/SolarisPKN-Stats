@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:00:23.342Z",
+  "updatedAt": "2026-12-15T18:00:48.299Z",
   "cloudflare": {
     "requests": 1514,
     "visitors": 161,
@@ -89,16 +89,16 @@
     }
   },
   "pagespeed": {
-    "performance": 98,
+    "performance": 99,
     "accessibility": 100,
     "bestPractices": 92,
     "seo": 100,
     "firstContentfulPaint": 431,
     "largestContentfulPaint": 431,
-    "totalBlockingTime": 131,
+    "totalBlockingTime": 83,
     "cumulativeLayoutShift": 0,
-    "speedIndex": 561,
-    "timeToInteractive": 1072,
+    "speedIndex": 815,
+    "timeToInteractive": 1024,
     "url": "https://villars.solarispkn.com.ar",
     "strategy": "desktop"
   }
