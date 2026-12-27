@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:00:18.201Z",
+  "updatedAt": "2026-12-27T23:00:23.953Z",
   "cloudflare": {
     "requests": 2096,
     "visitors": 361,
@@ -18,7 +18,7 @@
     "description": "Sitio web informativo de Villars",
     "homepageUrl": "https://villars.solarispkn.com.ar",
     "license": null,
-    "sizeKB": 382455,
+    "sizeKB": 382574,
     "isArchived": false,
     "isFork": false,
     "primaryLanguage": "MDX",
@@ -85,7 +85,7 @@
       "limit": 5000,
       "cost": 1,
       "remaining": 4995,
-      "resetAt": "2026-12-27T18:00:14Z"
+      "resetAt": "2026-12-28T00:00:15Z"
     }
   },
   "pagespeed": {
