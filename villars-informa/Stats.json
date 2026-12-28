@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:00:18.622Z",
+  "updatedAt": "2026-12-28T23:00:26.527Z",
   "cloudflare": {
     "requests": 3523,
     "visitors": 637,
@@ -18,7 +18,7 @@
     "description": "Sitio web informativo de Villars",
     "homepageUrl": "https://villars.solarispkn.com.ar",
     "license": null,
-    "sizeKB": 382574,
+    "sizeKB": 382583,
     "isArchived": false,
     "isFork": false,
     "primaryLanguage": "MDX",
@@ -72,20 +72,20 @@
       "news-platform"
     ],
     "defaultBranch": "main",
-    "totalCommits": 149,
+    "totalCommits": 150,
     "lastCommit": {
-      "sha": "f5c8eb6c0859c8103037072ac56e7fde443f3b2f",
+      "sha": "6e0cb5bc2c1492f33dda20b2df09928ad81c9da3",
       "message": "data(transport): actualizar horarios",
-      "date": "2026-12-27T16:53:51Z"
+      "date": "2026-12-28T20:43:34Z"
     },
     "createdAt": "2026-07-10T22:42:05Z",
     "updatedAt": "2026-11-11T18:50:34Z",
-    "pushedAt": "2026-12-27T16:53:52Z",
+    "pushedAt": "2026-12-28T20:43:35Z",
     "_rateLimit": {
       "limit": 5000,
       "cost": 1,
       "remaining": 4996,
-      "resetAt": "2026-12-28T18:00:15Z"
+      "resetAt": "2026-12-29T00:00:15Z"
     }
   },
   "pagespeed": {
